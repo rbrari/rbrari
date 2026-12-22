@@ -2,8 +2,8 @@
 
 I'm a Software Engineer in Tirana, building web products end to end and putting AI to work in them.
 
-- 🔭 Currently working with TypeScript and Effect, React, Next.js, Expo, Vue and Astro, on Cloudflare and Vercel.
-- 🤖 AI engineering with Claude and Codex: LLM features in production and agent-driven development.
+- 🔭 Currently building with TypeScript and Effect: React, Next.js, Expo and Astro on the front, Hono and Node.js behind, on Cloudflare and Vercel.
+- 🤖 AI engineering: LLM features in production, and agent-driven development with Claude Code and Codex.
 - 💼 Open to freelance work.
 
 ### How to reach me:
