@@ -2,7 +2,7 @@
 
 I'm a Software Engineer in Tirana, building web products end to end and putting AI to work in them.
 
-- 🔭 Currently building with TypeScript, React and Effect, on Cloudflare and Vercel.
+- 🔭 Currently building with TypeScript, React and Effect, on Cloudflare.
 - 🤖 AI engineering: LLM features in production, and agent-driven development with Claude Code and Codex.
 - 💼 Open to freelance work.
 
@@ -21,6 +21,5 @@ I'm a Software Engineer in Tirana, building web products end to end and putting 
 [![Hono logo](./icons/Hono.svg)](https://hono.dev/)
 [![PostgreSQL logo](./icons/PostgreSQL.svg)](https://www.postgresql.org/)
 [![Cloudflare logo](./icons/Cloudflare.svg)](https://workers.cloudflare.com/)
-[![Vercel logo](./icons/Vercel.svg)](https://vercel.com/)
 [![Claude logo](./icons/Claude.svg)](https://claude.com/)
 [![Codex logo](./icons/Codex.svg)](https://openai.com/codex/)
